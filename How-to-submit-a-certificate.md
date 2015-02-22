@@ -4,7 +4,7 @@ Encode the public key using Base64
 
 Sign the username of the user and encode using Base64
 
-Example class @ (https://github.com/gsp8181/TrustedThirdParty/blob/master/RESTService/src/main/java/com/team2/security/CertificateTools.java)
+Example class @ [com.team2.security.CertificateTools](https://github.com/gsp8181/TrustedThirdParty/blob/master/RESTService/src/main/java/com/team2/security/CertificateTools.java)
 
 POST to http://localhost:8080/service/rest/certificates/geoff using a JSON object with parameters
 
