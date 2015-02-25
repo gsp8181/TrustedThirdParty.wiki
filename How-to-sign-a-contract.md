@@ -50,5 +50,5 @@ POST `{"sig":"MCwCFDNXvHlwVnouQgHQNEN1Ks1XASCrAhQ6D56OuGaoox6izENgwWMJnUxYlw=="}
 GET http://localhost:8080/service/rest/contracts/4/0?signedId=MCwCFErBLN4OJuNdUoFGcBggHVEXMx5yAhR1tFjayL730C4IGSjaorOfMgqHfg==
 
 ##5
-GET localhost:8080/service/rest/contracts/5/0?signedId=MC0CFD7dA5AZY5gPGbqOeQdqsJrGCzxkAhUAlfTECsnyDb6KTOFiakY4MGZYUFs=
+GET http://localhost:8080/service/rest/contracts/5/0?signedId=MC0CFD7dA5AZY5gPGbqOeQdqsJrGCzxkAhUAlfTECsnyDb6KTOFiakY4MGZYUFs=
 
