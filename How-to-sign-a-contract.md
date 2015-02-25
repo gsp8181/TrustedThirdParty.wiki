@@ -41,3 +41,7 @@ Should return 201 CREATED
 ##2
 
 GET [http://localhost:8080/service/rest/contracts/2/bob](http://localhost:8080/service/rest/contracts/2/bob)
+
+##3
+
+POST `{"sig":"MCwCFDNXvHlwVnouQgHQNEN1Ks1XASCrAhQ6D56OuGaoox6izENgwWMJnUxYlw=="}` to [http://localhost:8080/service/rest/contracts/3/0](http://localhost:8080/service/rest/contracts/3/0)
