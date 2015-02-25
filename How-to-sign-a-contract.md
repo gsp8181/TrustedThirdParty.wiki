@@ -26,10 +26,18 @@ POST `{"publicKey":"MIIBtzCCASwGByqGSM44BAEwggEfAoGBAP1/U4EddRIpUt9KnC7s5Of2EbdS
 
 SigA(H(Doc)) `MCwCFEMaVzFEPA3L7HFGhxYk+8N5h21GAhQDi2UPlAF1YkYyoP0t4m39j7Jhpg==`
 
+SigB(SigA(H(Doc))) `MCwCFDNXvHlwVnouQgHQNEN1Ks1XASCrAhQ6D56OuGaoox6izENgwWMJnUxYlw==`
+
 Doc `Hello, world!`
 
 #Steps
 
 ##1
 
-POST  `{"doc":"Hello, world!","username":"geoff","recipient":"bob","sig":"MCwCFEMaVzFEPA3L7HFGhxYk+8N5h21GAhQDi2UPlAF1YkYyoP0t4m39j7Jhpg=="}` to to [http://localhost:8080/service/rest/contracts/1](http://localhost:8080/service/rest/contracts/1)
+POST  `{"doc":"Hello, world!","username":"geoff","recipient":"bob","sig":"MCwCFEMaVzFEPA3L7HFGhxYk+8N5h21GAhQDi2UPlAF1YkYyoP0t4m39j7Jhpg=="}` to [http://localhost:8080/service/rest/contracts/1](http://localhost:8080/service/rest/contracts/1)
+
+Should return 201 CREATED
+
+##2
+
+GET [http://localhost:8080/service/rest/contracts/2/bob](http://localhost:8080/service/rest/contracts/2/bob)
