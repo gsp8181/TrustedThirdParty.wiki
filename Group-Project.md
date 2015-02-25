@@ -40,7 +40,7 @@ For the basic fair exchange service you will use AWS to implement a Trusted Docu
 </p>
 
 <p>
-<img id="fairex" src="http://homepages.cs.ncl.ac.uk/nick.cook/csc8109/fairexchange.jpg" alt="fairexchange" <!--width="839" height="245"--> />  
+<img id="fairex" src="http://homepages.cs.ncl.ac.uk/nick.cook/csc8109/fairexchange.jpg" alt="fairexchange" width="839" height="245" />  
 </p>
 
 <p>
