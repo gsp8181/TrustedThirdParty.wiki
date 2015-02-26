@@ -4,7 +4,7 @@
 
 3 - Open server.xml file, and search for Connector port="8443". Uncomment it.
 
-4 - Add these on the xml block; **keystoreFile="conf\cert.keystore" keystorePass="tomcat"** (JSSE implementation)
+4 - Add these on the xml block; `keystoreFile="conf\cert.keystore" keystorePass="tomcat"` (JSSE implementation)
 
 5 - Save it, restart the server and go to this link. `https://localhost:8443/`
 
