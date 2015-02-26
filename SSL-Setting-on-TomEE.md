@@ -2,7 +2,7 @@
 
 2 - Place the certificate to `{tomee-home}\conf` folder.
 
-3 - Open server.xml file, and search for `Connector port="8443"`. Uncomment it.
+3 - In the same folder, Open server.xml file, and search for `Connector port="8443"`. Uncomment it.
 
 4 - Add these on the xml block; `keystoreFile="conf\cert.keystore" keystorePass="tomcat"` (JSSE implementation)
 
