@@ -30,11 +30,15 @@ SigB(SigA(H(Doc))) `MCwCFDNXvHlwVnouQgHQNEN1Ks1XASCrAhQ6D56OuGaoox6izENgwWMJnUxY
 
 Doc `Hello, world!`
 
+DocData `SGVsbG8sIHdvcmxkIQ==`
+
+DocName `hello.txt`
+
 #Steps
 
 ##1
 
-POST  `{"doc":"Hello, world!","username":"geoff","recipient":"bob","sig":"MCwCFEMaVzFEPA3L7HFGhxYk+8N5h21GAhQDi2UPlAF1YkYyoP0t4m39j7Jhpg=="}` to [http://localhost:8080/service/rest/contracts/1](http://localhost:8080/service/rest/contracts/1)
+POST  `{"docData":"SGVsbG8sIHdvcmxkIQ==", "docName":"hello.txt","username":"geoff","recipient":"bob","sig":"MCwCFEMaVzFEPA3L7HFGhxYk+8N5h21GAhQDi2UPlAF1YkYyoP0t4m39j7Jhpg=="}` to [http://localhost:8080/service/rest/contracts/1](http://localhost:8080/service/rest/contracts/1)
 
 Should return 201 CREATED
 
