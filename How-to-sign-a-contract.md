@@ -26,7 +26,7 @@ POST `{"publicKey":"MIIBtzCCASwGByqGSM44BAEwggEfAoGBAP1/U4EddRIpUt9KnC7s5Of2EbdS
 
 SigA(H(Doc)) `MCwCFGkHb5qySwpPiFf8CYeJH1MCN5NlAhQ697MyIST/ZGyjxSrh6Hh66iSqEw==` 
 
-SigB(SigA(H(Doc))) `MCwCFDNXvHlwVnouQgHQNEN1Ks1XASCrAhQ6D56OuGaoox6izENgwWMJnUxYlw==`
+SigB(SigA(H(Doc))) `MC0CFF2O5M252oAk1QnHqVS7UESayC5QAhUAiWD2GUqCuYco/bwfvznGmho2N0k=`
 
 Doc `Hello, world!`
 
@@ -38,7 +38,7 @@ DocName `hello.txt`
 
 ##1
 
-POST  `{"docData":"SGVsbG8sIHdvcmxkIQ==", "docName":"hello.txt","username":"geoff","recipient":"bob","sig":"MCwCFEMaVzFEPA3L7HFGhxYk+8N5h21GAhQDi2UPlAF1YkYyoP0t4m39j7Jhpg=="}` to [http://localhost:8080/service/rest/contracts/1](http://localhost:8080/service/rest/contracts/1)
+POST  `{"docData":"SGVsbG8sIHdvcmxkIQ==", "docName":"hello.txt", "username":"geoff", "recipient":"bob", "sig":"MCwCFGkHb5qySwpPiFf8CYeJH1MCN5NlAhQ697MyIST/ZGyjxSrh6Hh66iSqEw=="}` to [http://localhost:8080/service/rest/contracts/1](http://localhost:8080/service/rest/contracts/1)
 
 Should return 201 CREATED
 
@@ -48,7 +48,7 @@ GET [http://localhost:8080/service/rest/contracts/2/bob](http://localhost:8080/s
 
 ##3
 
-POST `{"sig":"MCwCFDNXvHlwVnouQgHQNEN1Ks1XASCrAhQ6D56OuGaoox6izENgwWMJnUxYlw=="}` to [http://localhost:8080/service/rest/contracts/3/0](http://localhost:8080/service/rest/contracts/3/0)
+POST `{"sig":"MC0CFF2O5M252oAk1QnHqVS7UESayC5QAhUAiWD2GUqCuYco/bwfvznGmho2N0k="}` to [http://localhost:8080/service/rest/contracts/3/0](http://localhost:8080/service/rest/contracts/3/0)
 
 ##4
 GET http://localhost:8080/service/rest/contracts/4/0?signedId=MCwCFErBLN4OJuNdUoFGcBggHVEXMx5yAhR1tFjayL730C4IGSjaorOfMgqHfg==
