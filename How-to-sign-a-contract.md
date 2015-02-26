@@ -24,13 +24,13 @@ POST `{"publicKey":"MIIBtzCCASwGByqGSM44BAEwggEfAoGBAP1/U4EddRIpUt9KnC7s5Of2EbdS
 
 #Contract
 
-SigA(H(Doc)) `MCwCFEMaVzFEPA3L7HFGhxYk+8N5h21GAhQDi2UPlAF1YkYyoP0t4m39j7Jhpg==`
+SigA(H(Doc)) `MCwCFGkHb5qySwpPiFf8CYeJH1MCN5NlAhQ697MyIST/ZGyjxSrh6Hh66iSqEw==` 
 
 SigB(SigA(H(Doc))) `MCwCFDNXvHlwVnouQgHQNEN1Ks1XASCrAhQ6D56OuGaoox6izENgwWMJnUxYlw==`
 
 Doc `Hello, world!`
 
-DocData `SGVsbG8sIHdvcmxkIQ==`
+DocData `SGVsbG8sIHdvcmxkIQ==` <- This is signed to make siga, its doc in base64-utf8
 
 DocName `hello.txt`
 
