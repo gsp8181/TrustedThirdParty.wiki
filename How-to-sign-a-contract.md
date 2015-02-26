@@ -48,11 +48,10 @@ GET [http://localhost:8080/service/rest/contracts/2/bob](http://localhost:8080/s
 
 ##3
 
-POST `{"sig":"MC0CFF2O5M252oAk1QnHqVS7UESayC5QAhUAiWD2GUqCuYco/bwfvznGmho2N0k="}` to [http://localhost:8080/service/rest/contracts/3/0](http://localhost:8080/service/rest/contracts/3/0)
+POST `{"sig":"MCwCFDXNiNuykcxQbWvZ6qGuAlp5B7ZgAhR5oOGsxD6pjUXscQ5X/gUygy1VvA=="}` to [http://localhost:8080/service/rest/contracts/3/0](http://localhost:8080/service/rest/contracts/3/0)
 
 ##4
 GET http://localhost:8080/service/rest/contracts/4/0?signedId=MCwCFErBLN4OJuNdUoFGcBggHVEXMx5yAhR1tFjayL730C4IGSjaorOfMgqHfg==
 
 ##5
 GET http://localhost:8080/service/rest/contracts/5/0?signedId=MC0CFD7dA5AZY5gPGbqOeQdqsJrGCzxkAhUAlfTECsnyDb6KTOFiakY4MGZYUFs=
-
