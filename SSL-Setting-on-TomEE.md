@@ -1,8 +1,8 @@
 1 - Download certificate (cert.keystore). `https://www.mediafire.com/?r0dw7wmbbj6736s`
 
-2 - Place the certificate to {tomee-home}\conf folder.
+2 - Place the certificate to `{tomee-home}\conf` folder.
 
-3 - Open server.xml file, and search for Connector port="8443". Uncomment it.
+3 - Open server.xml file, and search for `Connector port="8443"`. Uncomment it.
 
 4 - Add these on the xml block; `keystoreFile="conf\cert.keystore" keystorePass="tomcat"` (JSSE implementation)
 
