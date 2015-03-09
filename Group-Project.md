@@ -76,7 +76,7 @@ Step 4 only succeeds if Bob provided a valid receipt for Alice's document in ste
 	<li>Add notification to the system (i) to trigger step 2 of the protocol and (ii) to trigger step 5 of the protocol.</li>
 	<li>Implement authorisation of actions performed by service clients.</li>
 	<li>Implement exchange abort, e.g. so that after step 1 Alice can send a request to abort an exchange to the TDS and the TDS will remove the document from the store and signal aborted exchange in response to any request from Bob. Note, the TDS must only abort an exchange if, at the same time, the fairness guarantee can be maintained. The protocol cannot be aborted once Alice can obtain Bob's receipt. Similarly, the protocol cannot be aborted once Bob can obtain Alice's document.</li>
-	<li>Implement a TTP service to support either offline or online TTP fair exchange. See <a href="kremer-nrsurvey-2002.pdf">Kremer et al's survey</a> for details of such protocols.</li>
+	<li>Implement a TTP service to support either offline or online TTP fair exchange. See <a href="http://homepages.cs.ncl.ac.uk/nick.cook/csc8109/kremer-nrsurvey-2002.pdf">Kremer et al's survey</a> for details of such protocols.</li>
 </ul>
 
 <h2>3 Design decisions</h2>
@@ -173,7 +173,7 @@ The group report contributes 90% of the group component of the module mark. The 
 </p>
 
 <p>
-The marking guidelines for the group reports are provided <a href="marking-guidelines.pdf">in a separate document</a>.
+The marking guidelines for the group reports are provided <a href="http://homepages.cs.ncl.ac.uk/nick.cook/csc8109/marking-guidelines.pdf">in a separate document</a>.
 </p>
 
 <p>There is a timetabled session to introduce the project and answer queries 10.00-12.00 on Monday 9 February 2015 in CLT.7.01.
