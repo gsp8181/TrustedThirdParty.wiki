@@ -173,13 +173,5 @@ The group report contributes 90% of the group component of the module mark. The 
 </p>
 
 <p>
-The marking guidelines for the group reports are provided <a href="http://homepages.cs.ncl.ac.uk/nick.cook/csc8109/marking-guidelines.pdf">in a separate document</a>.
-</p>
-
-<p>There is a timetabled session to introduce the project and answer queries 10.00-12.00 on Monday 9 February 2015 in CLT.7.01.
-</p>
-
-<hr />
-<p>
 <a name="coffey-saidha">*</a> T. Coffey and P. Saidha. Non-repudiation with mandatory proof of receipt. ACM SIGCOMM Comp. Commun. Review, Vol 26, No 1, pp. 6-17, 1996.</p>
 </body>
